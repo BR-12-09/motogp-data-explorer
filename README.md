@@ -16,9 +16,9 @@ Interface web avec Flask
  
 ### 1️⃣ Clonez le projet
 
-git clone https://github.com/votre-repo/ProjMotoGP.git
+git clone https://github.com/BR-12-09/motogp-data-explorer.git
 
-cd ProjMotoGP
+cd motogp-data-explorer
 
 ### 2️⃣ Installation de l'environnement
 
