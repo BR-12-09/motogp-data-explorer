@@ -1,38 +1,36 @@
 # MotoGP Data Explorer
 
-Who rode for Ducati in 2025? Which team did Fabio Quartararo start with? This ESIEE Paris data engineering project connects season entries to rider histories and makes them searchable through a French-language web app.
+Type `vinales` or `12` to find Maverick Viñales. His profile shows that he rode for Aprilia Racing in 2024 and Red Bull KTM Tech3 in 2025, with the same race number both years.
 
-**[Open the offline demo file](docs/demo.html)** on GitHub, click **Download raw file**, then open the downloaded HTML file in a browser. It includes all **22 official riders, 11 teams and 5 manufacturers** for 2025. No installation, account or network connection is needed once downloaded.
+I chose MotoGP for a web scraping assignment at ESIEE Paris. The French interface covers the 2025 grid, with 22 full-time riders, 11 teams and 5 manufacturers.
 
-Try `vinales` to find Maverick Viñales, `fa qua` to combine first and last name prefixes, or `93` to search by race number. Open a rider profile to see their team history and follow the link to their teammate.
+**[Try the offline demo](docs/demo.html)**. Click **Download raw file** on GitHub and open the saved HTML in a browser. Try `fa qua` to find Fabio Quartararo, or browse the [teams](docs/teams.png).
 
-![MotoGP Explorer home page with search and the first six riders](docs/home.png)
+![Search by name or race number on the 2025 grid](docs/home.png)
 
-## From season entries to searchable profiles
+## Keeping the right team after a transfer
 
-A rider's current team can differ from the team they raced for in 2025. The collector looks up the requested season in each rider's career, keeps official entries and uses the team and number from that season.
+A rider’s current profile can change long after a season ends. The [collector](ProjMotoGP/spiders/riders.py) looks up the requested year in the rider’s career history and takes the team and number from that entry. It keeps official riders and leaves out substitutes and wild cards.
 
-1. **Scrapy** retrieves a season, the two category identifiers used by the roster and statistics endpoints, the teams and their riders. Five spiders write temporary JSON files.
-2. **Python** checks rider identifiers, names and team references. For the 2025 season it also checks the expected grid size before publishing.
-3. **Elasticsearch** indexes normalized names and race numbers using a content-based edition ID. Reimporting identical data reuses the same document IDs. **MongoDB** stores one grid per season after indexing succeeds.
-4. **Flask** serves the rider and team pages and returns up to eight suggestions from `GET /api/riders?q=qua`. Search matches the start of each word and ignores case and accents.
+Five Scrapy spiders collect the season, category identifiers, teams and rider profiles. The [import](ProjMotoGP/refresh.py) checks for duplicate riders and missing teams. For 2025 it also checks the grid size.
 
-The [team view](docs/teams.png) groups riders by team and identifies each manufacturer.
+The full app uses MongoDB for season records and Elasticsearch for prefix search. The [indexer](ProjMotoGP/storage.py) derives document IDs from the data and the rider ID, so importing the same grid twice keeps a single entry per rider. Flask returns up to eight suggestions as you type.
 
-## Run locally
+## Run with the saved grid
 
-Use Python 3.12. Run commands from the repository root in a virtual environment. The sample app needs only Flask and its dependencies.
+From the repository root in a Python 3.12 virtual environment, run the following commands.
 
 ```bash
 python -m pip install -r requirements.txt
 python app.py
 ```
 
-Open [the local app](http://127.0.0.1:5000/). The default mode reads the [bundled 2025 grid](sample/grid-2025.json). It searches locally and does not contact the MotoGP API.
+Open [the local app](http://127.0.0.1:5000/). This mode reads the [2025 sample](sample/grid-2025.json) and searches it in memory.
 
-## Run the full pipeline
+<details>
+<summary>Collect the data and run with MongoDB and Elasticsearch</summary>
 
-On Linux or WSL with Python 3.12, Bash and Docker Compose v2, start Docker and run the following commands. The first script creates a local virtual environment. The second starts MongoDB and Elasticsearch. The third collects the 2025 grid, imports it and starts the app.
+On Linux or WSL, start Docker and use Bash, Python 3.12 and Docker Compose v2.
 
 ```bash
 bash setup_environnement.sh
@@ -40,28 +38,23 @@ bash setup_docker.sh
 bash setup_scrapping.sh 2025
 ```
 
-The services bind to loopback for local development. Use ports 27017, 9200 and 5000. If a port is occupied, stop the conflicting local service first. The database services have no authentication in this local setup. Keep them private.
+These scripts create a virtual environment, start both databases, import the season and launch Flask. The databases use loopback ports 27017 and 9200 without authentication. Keep this setup local.
 
-After the initial import, restart the app without scraping again.
+To restart the app with an existing import, use `.venv/bin/python app.py --live --year 2025`. For a JSON export only, run `.venv/bin/python -m ProjMotoGP.refresh --year 2025 --collect-only`. The output is `data/grid-2025.json`.
 
-```bash
-.venv/bin/python app.py --live --year 2025
-```
+Press Ctrl+C to stop Flask. Run `docker compose down` to stop the services and keep the database volumes.
 
-To collect the grid into `data/grid-2025.json` without writing to either database, run `.venv/bin/python -m ProjMotoGP.refresh --year 2025 --collect-only`. To stop the app, press Ctrl+C. Use `docker compose down` to stop the services and keep the named volumes.
+</details>
 
-## Tests and demo export
+<details>
+<summary>Tests and HTML export</summary>
 
-```bash
-python -m unittest discover -s tests -v
-```
+Run `python -m unittest discover -s tests -v`. The Flask-only environment runs the app checks. Install `requirements-full.txt` to include the collector and storage tests. After editing the sample, templates, CSS or JavaScript, run `python export_demo.py` to refresh the offline file.
 
-The sample environment runs the app and data checks. Installing `requirements-full.txt` also enables the collector and storage tests. Tests use local fixtures and mocks. After changing the sample, templates, CSS or JavaScript, run `python export_demo.py` to rebuild the offline file before testing.
+</details>
 
-## Data and scope
+## Data source
 
-The sample was collected on 26 December 2026 from the [MotoGP team feed for 2025](https://api.pulselive.motogp.com/motogp/v1/teams?categoryUuid=737ab122-76e1-4081-bedb-334caaa18c70&seasonYear=2025) and the associated rider profiles. The sample keeps rider names, countries, identifiers, teams, numbers and premier-class team histories through 2025. It excludes substitute and wild-card riders from the starting grid.
+I used the [MotoGP team feed](https://api.pulselive.motogp.com/motogp/v1/teams?categoryUuid=737ab122-76e1-4081-bedb-334caaa18c70&seasonYear=2025) and rider profiles for the snapshot dated 26 December 2026. Team histories stop at 2025. The full app also shows career totals as of collection, which may include later races. A dash means the statistic was unavailable.
 
-The full app also shows career totals as reported at collection time. These totals can include results after the selected year. A dash indicates missing statistics. The project was tested against the 2025 grid. Other seasons depend on the source's coverage of official entries. The provider may change its API or limit access, so the offline demo remains available independently.
-
-Independent academic project. MotoGP and the teams retain their respective trademarks.
+Only the 2025 grid has been tested. The API can change. This is an independent student project.
