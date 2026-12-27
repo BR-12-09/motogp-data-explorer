@@ -1,0 +1,25 @@
+{% macro finder(query='') %}
+<form class="finder" action="/recherche" method="get" role="search">
+  <div class="field">
+    <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15L22 22"/></svg>
+    <input type="search" aria-label="Nom ou numéro du pilote" name="query" placeholder="Nom ou numéro du pilote" value="{{ query }}" maxlength="64" autocomplete="off">
+    <button type="submit">Rechercher</button>
+  </div>
+  <div class="matches" aria-live="polite" hidden></div>
+</form>
+{% endmacro %}
+
+{% macro rider_card(r) %}
+{% set t=teams[r.team_id] %}
+<a class="rider" data-make="{{ t.constructor_name }}" href="/{{ r.id }}">
+  <span class="plate">{{ r.number or '–' }}</span>
+  <span class="identity"><b>{{ r.name }} {{ r.surname }}</b><small>{{ t.name }}</small></span>
+  <span class="arrow" aria-hidden="true">→</span>
+</a>
+{% endmacro %}
+
+{% macro title(name, text) %}
+<div class="intro"><div class="shell"><div class="eyebrow">MotoGP &nbsp; / &nbsp; {{ year }}</div>
+  <h1>{{ name }}</h1><p>{{ text }}</p>
+</div></div>
+{% endmacro %}

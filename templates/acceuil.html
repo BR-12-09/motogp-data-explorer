@@ -1,73 +1,30 @@
-<!DOCTYPE html>
-<html lang="fr">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Accueil MotoGP</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: Arial, sans-serif;
-            background: url('https://cdn.lesnumeriques.com/news/22/224883/d4a500f4-grand-prix-motogp-de-grande-bretagne-2024-programme-tv-complet-et-horaires.jpg') no-repeat center center/cover;
-            height: 100vh;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            text-align: center;
-            color: white;
-        }
-
-        .container {
-            background: rgba(0, 0, 0, 0.6);
-            padding: 30px;
-            border-radius: 15px;
-        }
-
-        h1 {
-            font-size: 2.5em;
-            color: #e10600;
-            margin-bottom: 20px;
-        }
-
-        .menu {
-            display: flex;
-            flex-direction: column;
-            gap: 15px;
-        }
-
-        .menu a {
-            text-decoration: none;
-            color: white;
-            font-size: 1.2em;
-            padding: 12px 25px;
-            border: 2px solid white;
-            border-radius: 8px;
-            transition: 0.3s;
-            display: inline-block;
-        }
-
-        .menu a:hover {
-            background: #e10600;
-            border-color: #e10600;
-            transform: scale(1.05);
-        }
-    </style>
-</head>
-<body>
-
-    <div class="container">
-        <h1>MotoGP</h1>
-        <div class="menu">
-            <a href="riders"> Voir les Pilotes 2025</a>
-            <a href="teams"> Voir les Équipes 2025</a>
-            <a href="recherche"> Rechercher</a>
-        </div>
-    </div>
-
-</body>
-</html>
+{% extends "base.html" %}
+{% from "components.html" import finder, rider_card with context %}
+{% block content %}
+<div class="hero"><div class="shell">
+  <svg class="trail" viewBox="0 0 560 370" preserveAspectRatio="none" fill="none" aria-hidden="true">
+    <g transform="rotate(-16 270 180)">
+      <path d="M520 -50 L205 45 C-4 108 9 279 167 274 C291 270 276 138 403 143 C509 148 564 306 303 426" stroke="#282d37" stroke-width="110"/>
+      <path d="M520 -50 L205 45 C-4 108 9 279 167 274 C291 270 276 138 403 143 C509 148 564 306 303 426" stroke="#f13644" stroke-width="64"/>
+      <path d="M520 -50 L205 45 C-4 108 9 279 167 274 C291 270 276 138 403 143 C509 148 564 306 303 426" stroke="#f5f5f7" stroke-width="49" stroke-dasharray="14 14"/>
+      <path d="M520 -50 L205 45 C-4 108 9 279 167 274 C291 270 276 138 403 143 C509 148 564 306 303 426" stroke="#10131b" stroke-width="39"/>
+      <path d="M520 -50 L205 45 C-4 108 9 279 167 274 C291 270 276 138 403 143 C509 148 564 306 303 426" stroke="#90969d" stroke-width="1.5" stroke-dasharray="11 10"/>
+    </g>
+  </svg>
+  <div class="hero-copy">
+    <div class="eyebrow"><span class="flag"></span> Championnat du monde &nbsp;/&nbsp; {{ year }}</div>
+    <h1>La grille <em>MotoGP</em></h1>
+    <p>Retrouve les titulaires de la saison {{ year }}, leurs équipes et leur parcours en catégorie reine.</p>
+    {{ finder() }}
+  </div>
+</div></div>
+<div class="shell">
+  <div class="numbers">
+    <a href="/riders"><b>{{ roster|length }}</b> pilotes <span>→</span></a>
+    <a href="/teams"><b>{{ teams|length }}</b> équipes <span>→</span></a>
+    <a href="/teams"><b>{{ constructors }}</b> constructeurs <span>→</span></a>
+  </div>
+  <div class="section-title"><h2>Pilotes titulaires</h2><a href="/riders">Voir les {{ roster|length }} pilotes →</a></div>
+  <div class="grid">{% for r in roster[:6] %}{{ rider_card(r) }}{% endfor %}</div>
+</div>
+{% endblock %}

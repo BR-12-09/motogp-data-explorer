@@ -1,0 +1,4 @@
+-r requirements.txt
+Scrapy==2.13.4
+pymongo==4.20.3
+elasticsearch==8.15.1

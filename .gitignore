@@ -65,3 +65,12 @@ docs/_build/
 
 # PyBuilder
 target/
+# Local environments and working exports
+.venv/
+.pytest_cache/
+.env
+/seasons.json
+/categories.json
+/categoriestm.json
+/teams.json
+/riders.json

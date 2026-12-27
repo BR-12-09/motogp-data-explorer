@@ -1,0 +1,815 @@
+{
+  "year": 2025,
+  "teams": [
+    {
+      "id": "11d18b37-baba-400a-80c2-f8ddf040f97e",
+      "name": "Aprilia Racing",
+      "constructor_name": "Aprilia"
+    },
+    {
+      "id": "11729e67-d2cb-41ad-b3a8-4a0ac5768a5f",
+      "name": "BK8 Gresini Racing MotoGP",
+      "constructor_name": "Ducati"
+    },
+    {
+      "id": "892fff2f-7402-4fbd-99fb-5fd567d8a80c",
+      "name": "Ducati Lenovo Team",
+      "constructor_name": "Ducati"
+    },
+    {
+      "id": "ce837bd3-bc07-40ef-83cf-6a8025bededf",
+      "name": "Honda HRC Castrol",
+      "constructor_name": "Honda"
+    },
+    {
+      "id": "77a0174a-c84d-4955-a722-b39e4d8e4ce5",
+      "name": "Honda LCR",
+      "constructor_name": "Honda"
+    },
+    {
+      "id": "141b6f0f-7e53-4d27-9bdb-0ea8fba7e842",
+      "name": "Monster Energy Yamaha MotoGP",
+      "constructor_name": "Yamaha"
+    },
+    {
+      "id": "4130a48f-fa91-48be-a50c-f8a2e3f863a0",
+      "name": "Pertamina Enduro VR46 Racing Team",
+      "constructor_name": "Ducati"
+    },
+    {
+      "id": "598ccfb2-e0f1-4ad7-92b7-00ec9238a72c",
+      "name": "Prima Pramac Yamaha MotoGP",
+      "constructor_name": "Yamaha"
+    },
+    {
+      "id": "0b6cc118-a286-4343-9020-fb53c6f77c1a",
+      "name": "Red Bull KTM Factory Racing",
+      "constructor_name": "KTM"
+    },
+    {
+      "id": "8a8633cd-a3e2-4a3d-aa24-66b99014a9dd",
+      "name": "Red Bull KTM Tech3",
+      "constructor_name": "KTM"
+    },
+    {
+      "id": "8532f5e4-c2f3-417b-8c76-09302a826dd4",
+      "name": "SuperFile Trackhouse MotoGP Team",
+      "constructor_name": "Aprilia"
+    }
+  ],
+  "riders": [
+    {
+      "id": "5b9af34e-da94-4ca2-9c4c-6be0fc8b1bbc",
+      "name": "Jorge",
+      "surname": "Martin",
+      "country": "Spain",
+      "number": 1,
+      "team_id": "11d18b37-baba-400a-80c2-f8ddf040f97e",
+      "season_team": {
+        "2021": {
+          "name": "Prima Pramac Racing",
+          "number": 89
+        },
+        "2022": {
+          "name": "Prima Pramac Racing",
+          "number": 89
+        },
+        "2023": {
+          "name": "Prima Pramac Racing",
+          "number": 89
+        },
+        "2024": {
+          "name": "Prima Pramac Racing",
+          "number": 89
+        },
+        "2025": {
+          "name": "Aprilia Racing",
+          "number": 1
+        }
+      }
+    },
+    {
+      "id": "4a439bde-305a-4995-b3e7-783fa99f784a",
+      "name": "Johann",
+      "surname": "Zarco",
+      "country": "France",
+      "number": 5,
+      "team_id": "77a0174a-c84d-4955-a722-b39e4d8e4ce5",
+      "season_team": {
+        "2017": {
+          "name": "Monster Yamaha Tech 3",
+          "number": 5
+        },
+        "2018": {
+          "name": "Monster Yamaha Tech 3",
+          "number": 5
+        },
+        "2019": {
+          "name": "Red Bull KTM Factory Racing",
+          "number": 0
+        },
+        "2020": {
+          "name": "Sky VR46 Avintia",
+          "number": 5
+        },
+        "2021": {
+          "name": "Prima Pramac Racing",
+          "number": 5
+        },
+        "2022": {
+          "name": "Prima Pramac Racing",
+          "number": 5
+        },
+        "2023": {
+          "name": "Prima Pramac Racing",
+          "number": 5
+        },
+        "2024": {
+          "name": "Honda LCR",
+          "number": 5
+        },
+        "2025": {
+          "name": "Honda LCR",
+          "number": 5
+        }
+      }
+    },
+    {
+      "id": "5dfc20db-c3c4-4ecd-9c7c-f6cfd042031a",
+      "name": "Luca",
+      "surname": "Marini",
+      "country": "Italy",
+      "number": 10,
+      "team_id": "ce837bd3-bc07-40ef-83cf-6a8025bededf",
+      "season_team": {
+        "2021": {
+          "name": "Sky VR46 Avintia",
+          "number": 10
+        },
+        "2022": {
+          "name": "Mooney VR46 Racing Team",
+          "number": 10
+        },
+        "2023": {
+          "name": "Mooney VR46 Racing Team",
+          "number": 10
+        },
+        "2024": {
+          "name": "Honda HRC Castrol",
+          "number": 10
+        },
+        "2025": {
+          "name": "Honda HRC Castrol",
+          "number": 10
+        }
+      }
+    },
+    {
+      "id": "71df6f0d-51c3-4cdb-9f5c-51939e6f33f2",
+      "name": "Maverick",
+      "surname": "Viñales",
+      "country": "Spain",
+      "number": 12,
+      "team_id": "8a8633cd-a3e2-4a3d-aa24-66b99014a9dd",
+      "season_team": {
+        "2015": {
+          "name": "Team SUZUKI ECSTAR",
+          "number": 25
+        },
+        "2016": {
+          "name": "Team SUZUKI ECSTAR",
+          "number": 25
+        },
+        "2017": {
+          "name": "Movistar Yamaha MotoGP",
+          "number": 25
+        },
+        "2018": {
+          "name": "Monster Energy Yamaha MotoGP",
+          "number": 12
+        },
+        "2019": {
+          "name": "Monster Energy Yamaha MotoGP",
+          "number": 12
+        },
+        "2020": {
+          "name": "Monster Energy Yamaha MotoGP",
+          "number": 12
+        },
+        "2021": {
+          "name": "Monster Energy Yamaha MotoGP",
+          "number": 12
+        },
+        "2022": {
+          "name": "Aprilia Racing",
+          "number": 12
+        },
+        "2023": {
+          "name": "Aprilia Racing",
+          "number": 12
+        },
+        "2024": {
+          "name": "Aprilia Racing",
+          "number": 12
+        },
+        "2025": {
+          "name": "Red Bull KTM Tech3",
+          "number": 12
+        }
+      }
+    },
+    {
+      "id": "bf95d959-6a60-44f1-84b5-ded861e62578",
+      "name": "Fabio",
+      "surname": "Quartararo",
+      "country": "France",
+      "number": 20,
+      "team_id": "141b6f0f-7e53-4d27-9bdb-0ea8fba7e842",
+      "season_team": {
+        "2019": {
+          "name": "Petronas Yamaha SRT",
+          "number": 20
+        },
+        "2020": {
+          "name": "Petronas Yamaha SRT",
+          "number": 20
+        },
+        "2021": {
+          "name": "Monster Energy Yamaha MotoGP",
+          "number": 20
+        },
+        "2022": {
+          "name": "Monster Energy Yamaha MotoGP",
+          "number": 20
+        },
+        "2023": {
+          "name": "Monster Energy Yamaha MotoGP",
+          "number": 20
+        },
+        "2024": {
+          "name": "Monster Energy Yamaha MotoGP",
+          "number": 20
+        },
+        "2025": {
+          "name": "Monster Energy Yamaha MotoGP",
+          "number": 20
+        }
+      }
+    },
+    {
+      "id": "4113c5f7-33c5-4246-b05b-3f81f4ddbd8f",
+      "name": "Franco",
+      "surname": "Morbidelli",
+      "country": "Italy",
+      "number": 21,
+      "team_id": "4130a48f-fa91-48be-a50c-f8a2e3f863a0",
+      "season_team": {
+        "2018": {
+          "name": "Petronas Yamaha SRT",
+          "number": 21
+        },
+        "2019": {
+          "name": "Petronas Yamaha SRT",
+          "number": 21
+        },
+        "2020": {
+          "name": "Petronas Yamaha SRT",
+          "number": 21
+        },
+        "2021": {
+          "name": "Monster Energy Yamaha MotoGP",
+          "number": 21
+        },
+        "2022": {
+          "name": "Monster Energy Yamaha MotoGP",
+          "number": 21
+        },
+        "2023": {
+          "name": "Monster Energy Yamaha MotoGP",
+          "number": 21
+        },
+        "2024": {
+          "name": "Prima Pramac Racing",
+          "number": 21
+        },
+        "2025": {
+          "name": "Pertamina Enduro VR46 Racing Team",
+          "number": 21
+        }
+      }
+    },
+    {
+      "id": "00db2312-15f2-4333-be5c-4bbff9d17aec",
+      "name": "Enea",
+      "surname": "Bastianini",
+      "country": "Italy",
+      "number": 23,
+      "team_id": "8a8633cd-a3e2-4a3d-aa24-66b99014a9dd",
+      "season_team": {
+        "2021": {
+          "name": "Sky VR46 Avintia",
+          "number": 23
+        },
+        "2022": {
+          "name": "BK8 Gresini Racing MotoGP",
+          "number": 23
+        },
+        "2023": {
+          "name": "Ducati Lenovo Team",
+          "number": 23
+        },
+        "2024": {
+          "name": "Ducati Lenovo Team",
+          "number": 23
+        },
+        "2025": {
+          "name": "Red Bull KTM Tech3",
+          "number": 23
+        }
+      }
+    },
+    {
+      "id": "eec1f7dc-b115-44f6-82aa-73130e5c92cf",
+      "name": "Raul",
+      "surname": "Fernandez",
+      "country": "Spain",
+      "number": 25,
+      "team_id": "8532f5e4-c2f3-417b-8c76-09302a826dd4",
+      "season_team": {
+        "2022": {
+          "name": "Tech3 KTM Factory Racing",
+          "number": 25
+        },
+        "2023": {
+          "name": "CryptoDATA RNF MotoGP Team",
+          "number": 25
+        },
+        "2024": {
+          "name": "SuperFile Trackhouse MotoGP Team",
+          "number": 25
+        },
+        "2025": {
+          "name": "SuperFile Trackhouse MotoGP Team",
+          "number": 25
+        }
+      }
+    },
+    {
+      "id": "ade5ef32-01ea-487c-95ca-491544a668ed",
+      "name": "Brad",
+      "surname": "Binder",
+      "country": "South Africa",
+      "number": 33,
+      "team_id": "0b6cc118-a286-4343-9020-fb53c6f77c1a",
+      "season_team": {
+        "2020": {
+          "name": "Red Bull KTM Factory Racing",
+          "number": 33
+        },
+        "2021": {
+          "name": "Red Bull KTM Factory Racing",
+          "number": 33
+        },
+        "2022": {
+          "name": "Red Bull KTM Factory Racing",
+          "number": 33
+        },
+        "2023": {
+          "name": "Red Bull KTM Factory Racing",
+          "number": 33
+        },
+        "2024": {
+          "name": "Red Bull KTM Factory Racing",
+          "number": 33
+        },
+        "2025": {
+          "name": "Red Bull KTM Factory Racing",
+          "number": 33
+        }
+      }
+    },
+    {
+      "id": "fa8ac04c-8fa2-4c43-9aa5-cc79b1f35fb9",
+      "name": "Somkiat",
+      "surname": "Chantra",
+      "country": "Thailand",
+      "number": 35,
+      "team_id": "77a0174a-c84d-4955-a722-b39e4d8e4ce5",
+      "season_team": {
+        "2025": {
+          "name": "Honda LCR",
+          "number": 35
+        }
+      }
+    },
+    {
+      "id": "f55f9c34-8621-437b-ae04-ae2418720204",
+      "name": "Joan",
+      "surname": "Mir",
+      "country": "Spain",
+      "number": 36,
+      "team_id": "ce837bd3-bc07-40ef-83cf-6a8025bededf",
+      "season_team": {
+        "2019": {
+          "name": "Team SUZUKI ECSTAR",
+          "number": 36
+        },
+        "2020": {
+          "name": "Team SUZUKI ECSTAR",
+          "number": 36
+        },
+        "2021": {
+          "name": "Team SUZUKI ECSTAR",
+          "number": 36
+        },
+        "2022": {
+          "name": "Team SUZUKI ECSTAR",
+          "number": 36
+        },
+        "2023": {
+          "name": "Honda HRC Castrol",
+          "number": 36
+        },
+        "2024": {
+          "name": "Honda HRC Castrol",
+          "number": 36
+        },
+        "2025": {
+          "name": "Honda HRC Castrol",
+          "number": 36
+        }
+      }
+    },
+    {
+      "id": "ea39a0af-95d3-4a37-81a7-f332efdb9216",
+      "name": "Pedro",
+      "surname": "Acosta",
+      "country": "Spain",
+      "number": 37,
+      "team_id": "0b6cc118-a286-4343-9020-fb53c6f77c1a",
+      "season_team": {
+        "2024": {
+          "name": "Red Bull GASGAS Tech3",
+          "number": 31
+        },
+        "2025": {
+          "name": "Red Bull KTM Factory Racing",
+          "number": 37
+        }
+      }
+    },
+    {
+      "id": "04bf0ce4-5062-44fc-9745-ec85a8d8f8d3",
+      "name": "Alex",
+      "surname": "Rins",
+      "country": "Spain",
+      "number": 42,
+      "team_id": "141b6f0f-7e53-4d27-9bdb-0ea8fba7e842",
+      "season_team": {
+        "2017": {
+          "name": "Team SUZUKI ECSTAR",
+          "number": 42
+        },
+        "2018": {
+          "name": "Team SUZUKI ECSTAR",
+          "number": 42
+        },
+        "2019": {
+          "name": "Team SUZUKI ECSTAR",
+          "number": 42
+        },
+        "2020": {
+          "name": "Team SUZUKI ECSTAR",
+          "number": 42
+        },
+        "2021": {
+          "name": "Team SUZUKI ECSTAR",
+          "number": 42
+        },
+        "2022": {
+          "name": "Team SUZUKI ECSTAR",
+          "number": 42
+        },
+        "2023": {
+          "name": "Honda LCR",
+          "number": 42
+        },
+        "2024": {
+          "name": "Monster Energy Yamaha MotoGP",
+          "number": 42
+        },
+        "2025": {
+          "name": "Monster Energy Yamaha MotoGP",
+          "number": 42
+        }
+      }
+    },
+    {
+      "id": "b0c1fea6-2dd5-4e26-8a18-0ac9fe6870e4",
+      "name": "Jack",
+      "surname": "Miller",
+      "country": "Australia",
+      "number": 43,
+      "team_id": "598ccfb2-e0f1-4ad7-92b7-00ec9238a72c",
+      "season_team": {
+        "2015": {
+          "name": "Honda LCR",
+          "number": 43
+        },
+        "2016": {
+          "name": "Honda LCR",
+          "number": 43
+        },
+        "2017": {
+          "name": "ELF Marc VDS Racing Team",
+          "number": 43
+        },
+        "2018": {
+          "name": "Alma Pramac Racing",
+          "number": 43
+        },
+        "2019": {
+          "name": "Prima Pramac Racing",
+          "number": 43
+        },
+        "2020": {
+          "name": "Prima Pramac Racing",
+          "number": 43
+        },
+        "2021": {
+          "name": "Ducati Lenovo Team",
+          "number": 43
+        },
+        "2022": {
+          "name": "Ducati Lenovo Team",
+          "number": 43
+        },
+        "2023": {
+          "name": "Red Bull KTM Factory Racing",
+          "number": 43
+        },
+        "2024": {
+          "name": "Red Bull KTM Factory Racing",
+          "number": 43
+        },
+        "2025": {
+          "name": "Prima Pramac Yamaha MotoGP",
+          "number": 43
+        }
+      }
+    },
+    {
+      "id": "525b1551-f10b-4cfd-9b43-59af6fca654b",
+      "name": "Fabio",
+      "surname": "Di Giannantonio",
+      "country": "Italy",
+      "number": 49,
+      "team_id": "4130a48f-fa91-48be-a50c-f8a2e3f863a0",
+      "season_team": {
+        "2022": {
+          "name": "BK8 Gresini Racing MotoGP",
+          "number": 49
+        },
+        "2023": {
+          "name": "BK8 Gresini Racing MotoGP",
+          "number": 49
+        },
+        "2024": {
+          "name": "Pertamina Enduro VR46 Racing Team",
+          "number": 49
+        },
+        "2025": {
+          "name": "Pertamina Enduro VR46 Racing Team",
+          "number": 49
+        }
+      }
+    },
+    {
+      "id": "71052114-5bce-4307-908c-4cc2bd387aac",
+      "name": "Fermin",
+      "surname": "Aldeguer",
+      "country": "Spain",
+      "number": 54,
+      "team_id": "11729e67-d2cb-41ad-b3a8-4a0ac5768a5f",
+      "season_team": {
+        "2025": {
+          "name": "BK8 Gresini Racing MotoGP",
+          "number": 54
+        }
+      }
+    },
+    {
+      "id": "66b78301-5826-4986-b11e-fa68a7bd77a7",
+      "name": "Francesco",
+      "surname": "Bagnaia",
+      "country": "Italy",
+      "number": 63,
+      "team_id": "892fff2f-7402-4fbd-99fb-5fd567d8a80c",
+      "season_team": {
+        "2019": {
+          "name": "Prima Pramac Racing",
+          "number": 63
+        },
+        "2020": {
+          "name": "Prima Pramac Racing",
+          "number": 63
+        },
+        "2021": {
+          "name": "Ducati Lenovo Team",
+          "number": 63
+        },
+        "2022": {
+          "name": "Ducati Lenovo Team",
+          "number": 63
+        },
+        "2023": {
+          "name": "Ducati Lenovo Team",
+          "number": 1
+        },
+        "2024": {
+          "name": "Ducati Lenovo Team",
+          "number": 1
+        },
+        "2025": {
+          "name": "Ducati Lenovo Team",
+          "number": 63
+        }
+      }
+    },
+    {
+      "id": "e622ec5b-5ccf-457c-a67f-ec028f0ddf6e",
+      "name": "Marco",
+      "surname": "Bezzecchi",
+      "country": "Italy",
+      "number": 72,
+      "team_id": "11d18b37-baba-400a-80c2-f8ddf040f97e",
+      "season_team": {
+        "2022": {
+          "name": "Mooney VR46 Racing Team",
+          "number": 72
+        },
+        "2023": {
+          "name": "Mooney VR46 Racing Team",
+          "number": 72
+        },
+        "2024": {
+          "name": "Pertamina Enduro VR46 Racing Team",
+          "number": 72
+        },
+        "2025": {
+          "name": "Aprilia Racing",
+          "number": 72
+        }
+      }
+    },
+    {
+      "id": "41195f0f-9817-4a4d-913e-c1fbbb351d9b",
+      "name": "Alex",
+      "surname": "Marquez",
+      "country": "Spain",
+      "number": 73,
+      "team_id": "11729e67-d2cb-41ad-b3a8-4a0ac5768a5f",
+      "season_team": {
+        "2020": {
+          "name": "Honda HRC Castrol",
+          "number": 73
+        },
+        "2021": {
+          "name": "Honda LCR",
+          "number": 73
+        },
+        "2022": {
+          "name": "Honda LCR",
+          "number": 73
+        },
+        "2023": {
+          "name": "BK8 Gresini Racing MotoGP",
+          "number": 73
+        },
+        "2024": {
+          "name": "BK8 Gresini Racing MotoGP",
+          "number": 73
+        },
+        "2025": {
+          "name": "BK8 Gresini Racing MotoGP",
+          "number": 73
+        }
+      }
+    },
+    {
+      "id": "244b6f51-ac33-40ee-876d-9401dc9d1346",
+      "name": "Ai",
+      "surname": "Ogura",
+      "country": "Japan",
+      "number": 79,
+      "team_id": "8532f5e4-c2f3-417b-8c76-09302a826dd4",
+      "season_team": {
+        "2025": {
+          "name": "SuperFile Trackhouse MotoGP Team",
+          "number": 79
+        }
+      }
+    },
+    {
+      "id": "50b4fb1f-1785-4a9a-a65c-97d0de9daa22",
+      "name": "Miguel",
+      "surname": "Oliveira",
+      "country": "Portugal",
+      "number": 88,
+      "team_id": "598ccfb2-e0f1-4ad7-92b7-00ec9238a72c",
+      "season_team": {
+        "2019": {
+          "name": "Tech3 KTM Factory Racing",
+          "number": 88
+        },
+        "2020": {
+          "name": "Tech3 KTM Factory Racing",
+          "number": 88
+        },
+        "2021": {
+          "name": "Red Bull KTM Factory Racing",
+          "number": 88
+        },
+        "2022": {
+          "name": "Red Bull KTM Factory Racing",
+          "number": 88
+        },
+        "2023": {
+          "name": "CryptoDATA RNF MotoGP Team",
+          "number": 88
+        },
+        "2024": {
+          "name": "SuperFile Trackhouse MotoGP Team",
+          "number": 88
+        },
+        "2025": {
+          "name": "Prima Pramac Yamaha MotoGP",
+          "number": 88
+        }
+      }
+    },
+    {
+      "id": "23e50438-a657-4fb0-a190-3262b5472f29",
+      "name": "Marc",
+      "surname": "Marquez",
+      "country": "Spain",
+      "number": 93,
+      "team_id": "892fff2f-7402-4fbd-99fb-5fd567d8a80c",
+      "season_team": {
+        "2013": {
+          "name": "Honda HRC Castrol",
+          "number": 93
+        },
+        "2014": {
+          "name": "Honda HRC Castrol",
+          "number": 93
+        },
+        "2015": {
+          "name": "Honda HRC Castrol",
+          "number": 93
+        },
+        "2016": {
+          "name": "Honda HRC Castrol",
+          "number": 93
+        },
+        "2017": {
+          "name": "Honda HRC Castrol",
+          "number": 93
+        },
+        "2018": {
+          "name": "Honda HRC Castrol",
+          "number": 93
+        },
+        "2019": {
+          "name": "Honda HRC Castrol",
+          "number": 93
+        },
+        "2020": {
+          "name": "Honda HRC Castrol",
+          "number": 93
+        },
+        "2021": {
+          "name": "Honda HRC Castrol",
+          "number": 93
+        },
+        "2022": {
+          "name": "Honda HRC Castrol",
+          "number": 93
+        },
+        "2023": {
+          "name": "Honda HRC Castrol",
+          "number": 93
+        },
+        "2024": {
+          "name": "BK8 Gresini Racing MotoGP",
+          "number": 93
+        },
+        "2025": {
+          "name": "Ducati Lenovo Team",
+          "number": 93
+        }
+      }
+    }
+  ],
+  "source": "https://api.pulselive.motogp.com/motogp/v1/teams?categoryUuid=737ab122-76e1-4081-bedb-334caaa18c70&seasonYear=2025"
+}

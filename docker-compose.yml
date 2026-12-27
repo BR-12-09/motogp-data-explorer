@@ -1,26 +1,31 @@
-version: '3.8'
-
 services:
   mongodb:
-    image: mongo:latest
-    container_name: mongodb
+    image: mongo:7.0.14
     ports:
-      - "27017:27017"  # Exposer le port de MongoDB
+      - "127.0.0.1:27017:27017"
     volumes:
-      - mongo_data:/data/db  # Persister les données de MongoDB
-
+      - mongo_data:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping').ok || quit(1)"]
+      interval: 5s
+      timeout: 5s
+      retries: 24
   elasticsearch:
     image: docker.elastic.co/elasticsearch/elasticsearch:8.15.1
-    container_name: elasticsearch
     environment:
-      - discovery.type=single-node
-      - ES_JAVA_OPTS=-Xms512m -Xmx512m  # Configurations de mémoire
-      - xpack.security.enabled=false  # Désactiver la sécurité
+      discovery.type: single-node
+      ES_JAVA_OPTS: "-Xms512m -Xmx512m"
+      xpack.security.enabled: "false"
+      ingest.geoip.downloader.enabled: "false"
     ports:
-      - "9200:9200"  # Exposer le port d'Elasticsearch
+      - "127.0.0.1:9200:9200"
     volumes:
-      - es_data:/usr/share/elasticsearch/data  # Persister les données d'Elasticsearch
-
+      - es_data:/usr/share/elasticsearch/data
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS 'http://127.0.0.1:9200/_cluster/health?wait_for_status=yellow&timeout=3s' | grep -Eq 'green|yellow'"]
+      interval: 5s
+      timeout: 6s
+      retries: 30
 volumes:
   mongo_data:
   es_data:

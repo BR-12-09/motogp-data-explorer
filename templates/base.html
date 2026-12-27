@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}MotoGP Explorer{% endblock %} · {{ year }}</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header>
+    <div class="shell mast">
+      <a class="brand" href="/" aria-label="MotoGP Explorer, accueil"><i></i>MotoGP <span>Explorer</span></a>
+      <nav aria-label="Navigation">
+        {% for key, path, text in [('home','/','Accueil'),('riders','/riders','Pilotes'),('teams','/teams','Équipes'),('search','/recherche','Recherche')] %}
+          <a data-nav="{{ key }}" href="{{ path }}"{% if active == key %} aria-current="page"{% endif %}>{{ text }}</a>
+        {% endfor %}
+      </nav>
+      <span class="year">Saison {{ year }}</span>
+    </div>
+  </header>
+  <main>{% block content %}{% endblock %}</main>
+  <footer class="shell"><span>Projet étudiant · ESIEE Paris</span><span>{{ 'MongoDB + Elasticsearch' if live else 'Démonstration locale' }} · {{ year }}</span></footer>
+  <script src="/static/search.js"></script>
+</body>
+</html>
